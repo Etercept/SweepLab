@@ -15,7 +15,7 @@
 二进制与安装包放在 GitHub Releases，不塞进 Git 历史：
 
 - [SweepLab v1.0 Release](https://github.com/Etercept/SweepLab/releases/tag/v1.0)
-- 附件：`SweepLab-Android.apk`、`SweepLab-macOS.zip`、`SweepLab-source.zip`、`SHA256SUMS.txt`、`使用说明.md`，以及 `Signing/` 下 4 个公开校验文件
+- 附件：`SweepLab-Android.apk`、`SweepLab-macOS.zip`、`SweepLab-source.zip`、`SHA256SUMS.txt`、`USAGE.md`（中文使用说明），以及 `Signing_android-cert.pem`、`Signing_apk-verify.txt`、`Signing_mac-CodeResources.plist`、`Signing_mac-signature.txt` 4 个公开校验文件
 
 `Signing/` 里的 `android-cert.pem`、`apk-verify.txt`、`mac-CodeResources.plist`、`mac-signature.txt` 只含公钥与签名/资源摘要，可公开核对。私钥 `SweepLab.p12` 和 `Android-key-password.txt` 不进入仓库或 Release。
 
