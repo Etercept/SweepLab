@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+work/build/android/
+work/build/mac/
+work/build/cache/
+work/build/cache2/
+work/build/unpack/
+work/build/handoff-test.exe
+outputs/Android-key-password.txt
+outputs/Signing/SweepLab.p12
+outputs/Signing/Android-key-password.txt
+outputs/SweepLab-Android.apk
+outputs/SweepLab-macOS.zip
+outputs/SweepLab-source.zip
+.DS_Store

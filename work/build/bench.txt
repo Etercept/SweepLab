@@ -1,0 +1,13 @@
+gain 5 ['ok', 'ok', 'ok', 'ok', 'ok']
+known FIR + noise 5 ['ok', 'ok', 'ok', 'ok', 'ok']
+FIR tested bands 121 median/max abs dB 0.00022723611634756224 0.0007727238754640098
+drift + clipping + silence 3 ['ok', 'ok', 'ok', 'clipping', 'silence']
+estimated ppm 250.00 -250.00
+level outlier 4 ['ok', 'ok', 'ok', 'ok', 'outlier']
+missing + noise + truncated 2 ['ok', 'ok', 'sync_failed', 'short_or_missing', 'short_or_missing']
+drift limit 4 ['clock_drift', 'ok', 'ok', 'ok', 'ok']
+high ambient noise 0 ['low_snr', 'low_snr', 'low_snr', 'low_snr', 'low_snr']
+RMS average 5 ['ok', 'ok', 'ok', 'ok', 'ok']
+20ms echo 5 ['ok', 'ok', 'ok', 'ok', 'ok']
+noisy high bands 5 ['ok', 'ok', 'ok', 'ok', 'ok']
+PASS

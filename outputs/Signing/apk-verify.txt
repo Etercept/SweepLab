@@ -1,0 +1,17 @@
+Verifies
+Verified using v1 scheme (JAR signing): false
+Verified using v2 scheme (APK Signature Scheme v2): true
+Verified using v3 scheme (APK Signature Scheme v3): true
+Verified using v3.1 scheme (APK Signature Scheme v3.1): false
+Verified using v4 scheme (APK Signature Scheme v4): false
+Verified for SourceStamp: false
+Number of signers: 1
+Signer #1 certificate DN: CN=SweepLab Local Release
+Signer #1 certificate SHA-256 digest: b496a1348020519f9624d3541363b150e30e668c3adac25446a6aec0cf227bcc
+Signer #1 certificate SHA-1 digest: 7aa47c2f294a92cab05a2a7333b00cf0535c454c
+Signer #1 certificate MD5 digest: 51e464d20f1e473750b6d036a0bda305
+Signer #1 key algorithm: RSA
+Signer #1 key size (bits): 3072
+Signer #1 public key SHA-256 digest: 4154e99259497b89447eb1d272bd36e36c93940e29c4c9948f7a56ceb6dddfa8
+Signer #1 public key SHA-1 digest: a4f2c2ad4c95c6b39f43c29b7a72b8ab965f18b9
+Signer #1 public key MD5 digest: 8235560bd0243309bba853e948adc9a4

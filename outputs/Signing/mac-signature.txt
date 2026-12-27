@@ -1,0 +1,94 @@
+- path: build\mac\SweepLab.app\Contents\MacOS\SweepLab
+  file_size: 172560
+  file_sha256: 035969a58279521c4e271176375d588724879af8eac8ccb2a77848778a564d54
+  sub_path: macho-index:0
+  entity:
+    mach_o:
+      macho_linkedit_start_offset: 81920 / 0x14000
+      macho_signature_start_offset: 90080 / 0x15fe0
+      macho_signature_end_offset: 91043 / 0x163a3
+      macho_linkedit_end_offset: 96224 / 0x177e0
+      macho_end_offset: 96224 / 0x177e0
+      linkedit_signature_start_offset: 8160 / 0x1fe0
+      linkedit_signature_end_offset: 9123 / 0x23a3
+      linkedit_bytes_after_signature: 5181 / 0x143d
+      signature:
+        superblob_length: 963 / 0x3c3
+        blob_count: 3
+        blobs:
+        - slot: CodeDirectory (0)
+          magic: fade0c02
+          length: 907
+          sha1: b64f13165a3aed8a1e5499035a70f6e31173c1e9
+          sha256: 8b017b6bb4f0311a2c6917d5067da529ef9382cc20ede77a7d1c4a8ff0298152
+        - slot: RequirementSet (2)
+          magic: fade0c01
+          length: 12
+          sha1: 3a75f6db058529148e14dd7ea1b4729cc09ec973
+          sha256: 987920904eab650e75788c054aa0b0524e6a80bfc71aa32df8d237a61743f986
+        - slot: CMS Signature (65536)
+          magic: fade0b01
+          length: 8
+          sha1: 2a7254313aa41796079bb0e9d0f044345f69f98b
+          sha256: e6c83bc98a10348492c7d4d2378a54572ef29e1a5692ccd02b5e29f4b762d6a0
+        code_directory:
+          version: '0x20400'
+          flags: CodeSignatureFlags(ADHOC)
+          identifier: org.sweeplab.meter
+          digest_type: sha256
+          platform: 0
+          signed_entity_size: 90080
+          executable_segment_flags: ExecutableSegmentFlags(MAIN_BINARY)
+          code_digests_count: 22
+          slot_digests:
+          - 'Info (1): 27198bc085d9507a24070c0d4161fea4a01d35f5828c4a3aa5b95808fdc9b220'
+          - 'RequirementSet (2): 987920904eab650e75788c054aa0b0524e6a80bfc71aa32df8d237a61743f986'
+          - 'Resources (3): 054522e8734501892642cbe27dc6aa46f718096bd7efc5c15b2a7afc628397e3'
+        cms: null
+- path: build\mac\SweepLab.app\Contents\MacOS\SweepLab
+  file_size: 172560
+  file_sha256: 035969a58279521c4e271176375d588724879af8eac8ccb2a77848778a564d54
+  sub_path: macho-index:1
+  entity:
+    mach_o:
+      macho_linkedit_start_offset: 45056 / 0xb000
+      macho_signature_start_offset: 51728 / 0xca10
+      macho_signature_end_offset: 52403 / 0xccb3
+      macho_linkedit_end_offset: 57872 / 0xe210
+      macho_end_offset: 57872 / 0xe210
+      linkedit_signature_start_offset: 6672 / 0x1a10
+      linkedit_signature_end_offset: 7347 / 0x1cb3
+      linkedit_bytes_after_signature: 5469 / 0x155d
+      signature:
+        superblob_length: 675 / 0x2a3
+        blob_count: 3
+        blobs:
+        - slot: CodeDirectory (0)
+          magic: fade0c02
+          length: 619
+          sha1: eb345a2fce6dcea67536a83e1ff120275ae115cb
+          sha256: 4be1803422c4ca03d72d2a0f526c3c0f3e9fd2b81d568bfb072e279a6fe12f99
+        - slot: RequirementSet (2)
+          magic: fade0c01
+          length: 12
+          sha1: 3a75f6db058529148e14dd7ea1b4729cc09ec973
+          sha256: 987920904eab650e75788c054aa0b0524e6a80bfc71aa32df8d237a61743f986
+        - slot: CMS Signature (65536)
+          magic: fade0b01
+          length: 8
+          sha1: 2a7254313aa41796079bb0e9d0f044345f69f98b
+          sha256: e6c83bc98a10348492c7d4d2378a54572ef29e1a5692ccd02b5e29f4b762d6a0
+        code_directory:
+          version: '0x20400'
+          flags: CodeSignatureFlags(ADHOC)
+          identifier: org.sweeplab.meter
+          digest_type: sha256
+          platform: 0
+          signed_entity_size: 51728
+          executable_segment_flags: ExecutableSegmentFlags(MAIN_BINARY)
+          code_digests_count: 13
+          slot_digests:
+          - 'Info (1): 27198bc085d9507a24070c0d4161fea4a01d35f5828c4a3aa5b95808fdc9b220'
+          - 'RequirementSet (2): 987920904eab650e75788c054aa0b0524e6a80bfc71aa32df8d237a61743f986'
+          - 'Resources (3): 054522e8734501892642cbe27dc6aa46f718096bd7efc5c15b2a7afc628397e3'
+        cms: null
